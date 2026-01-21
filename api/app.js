@@ -1,3 +1,9 @@
+if (process.env.NODE_ENV !== 'production') 
+  require('dotenv').config();
+console.log("ENV CHECK", {
+  LOG_LEVEL: process.env.LOG_LEVEL,
+  CONNECTION_STRING: process.env.CONNECTION_STRING
+});
 var createError = require('http-errors');
 var express = require('express');
 var path = require('path');
